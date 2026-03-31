@@ -1,0 +1,73 @@
+# Simulation and build artifacts
+work/
+obj_dir/
+csrc/
+simv
+simv.daidir/
+simvision.wdb
+*.wdb
+*.vcd
+*.evcd
+*.fsdb
+*.wlf
+*.shm/
+*.shm
+
+# VCS
+transcript
+ucli.key
+.vlogansetup.args
+.vcomsetup.args
+
+# ModelSim/QuestaSim
+*.mti
+*.bak
+*.qdb
+*.qpg
+*.qtl
+*.rec
+modelsim.ini
+vsim.wlf
+wlf*
+
+# Vivado
+*.hbs
+*.runs/
+*.sim/
+*.srcs/
+.Xil/
+*.xml
+hs_err_pid*
+
+# Compiler generated files
+*.o
+*.so
+*.a
+*.lib
+*.exe
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# Build directories
+build/
+dist/
+*.egg-info/
+
+# Log files
+*.log
+verilator_output/
