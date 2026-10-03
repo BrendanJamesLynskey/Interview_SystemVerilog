@@ -91,6 +91,10 @@ Interview_SystemVerilog/
 └── .gitignore                     # Git ignore rules
 ```
 
+## Related Repositories
+
+- **[Verification Bridge: cocotb, Verilator and Golden Models](https://brendanjameslynskey.github.io/SimEng_05_Verification_Bridge_cocotb/)** — constrained-random stimulus, functional coverage crosses and a seeded bug on a SystemVerilog NTT core; code in [RTL_CoSim_NTT](https://github.com/BrendanJamesLynskey/RTL_CoSim_NTT) ([Simulation Engineering Toolkit](https://github.com/BrendanJamesLynskey/SimEng_Hub_Toolkit))
+
 ## Contributing
 
 Contributions are welcome. Please ensure:
