@@ -94,6 +94,7 @@ Interview_SystemVerilog/
 ## Related Repositories
 
 - **[Verification Bridge: cocotb, Verilator and Golden Models](https://brendanjameslynskey.github.io/SimEng_05_Verification_Bridge_cocotb/)** — constrained-random stimulus, functional coverage crosses and a seeded bug on a SystemVerilog NTT core; code in [RTL_CoSim_NTT](https://github.com/BrendanJamesLynskey/RTL_CoSim_NTT) ([Simulation Engineering Toolkit](https://github.com/BrendanJamesLynskey/SimEng_Hub_Toolkit))
+- Worked example: how the BRV32P core is checked: [lockstep against a reference model, directed tests and formal work](https://github.com/BrendanJamesLynskey/RISCV_RV32IMC_5stage/blob/main/README.md#verification-status)
 
 ## Contributing
 
